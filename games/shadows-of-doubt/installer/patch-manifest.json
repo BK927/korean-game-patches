@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "patchVersion": "0.1.0-rc1",
+  "supportedGameBuild": "26483926",
+  "supportedSource": [
+    {
+      "path": "English\\DDS\\dds.blocks.csv",
+      "sha256": "4BB8413644F6B0FCC052CB775256685C36A65D22724DFA07A6BE73A1405CEF98"
+    },
+    {
+      "path": "English\\Interface\\ui.interface.csv",
+      "sha256": "9FA123BC687680D1798A815A6882C78CCE0F5B2D6010F9B88C46C5165216F679"
+    }
+  ],
+  "files": [
+    {
+      "name": "LanguageSettings.txt",
+      "sha256": "7F195C1742EDF2E6EDF93D00C196CF03C1C3C2484D64CE99925502599F4D6BDC",
+      "bytes": 307
+    },
+    {
+      "name": "chapter.introduction.csv",
+      "sha256": "B91E7BABD5F357537E5D22509916B51ACEB4324510F07370B3E5ECF506EA9343",
+      "bytes": 18254
+    },
+    {
+      "name": "computer.csv",
+      "sha256": "3D70C371FEA1F06BC6DD4BFD540716310680CCCBE7B6FE2D572FFF9F800FAF3D",
+      "bytes": 10204
+    },
+    {
+      "name": "dds.blocks.csv",
+      "sha256": "9D1CD28080667F7F291CBA165344D7E2FB7154B192648B198E640780F8DF1E0A",
+      "bytes": 678346
+    },
+    {
+      "name": "descriptors.csv",
+      "sha256": "2D138F1BED57C7BF48996AEBBAB2869178C8F75D984BCF285267CE71423A0769",
+      "bytes": 8745
+    },
+    {
+      "name": "evidence.generic.csv",
+      "sha256": "CA3E50C7842FE7DE4100C6CFA29BC09473C18C6F716097E80D9BEFE2432DE541",
+      "bytes": 7178
+    },
+    {
+      "name": "evidence.names.csv",
+      "sha256": "96501455A4A82706AA6B5652235642FBABBD0C65AA8CF28A2A6546BC92F3DA27",
+      "bytes": 68654
+    },
+    {
+      "name": "evidence.syncdisks.csv",
+      "sha256": "9E9B44657AB0E6E51CC6FF461BF5E6F658044C5CFDAD2F5599C3700F312A55AE",
+      "bytes": 18693
+    },
+    {
+      "name": "jobs.csv",
+      "sha256": "63A2862E97486129586110C05DD53BEF0F0D5D08767C6500D77A7D292C7709FF",
+      "bytes": 4631
+    },
+    {
+      "name": "misc.csv",
+      "sha256": "E35592AB526D130E2F436225F9A0CF4E9469848ACC7B02B6BBC5CDF2815B0EDE",
+      "bytes": 2942
+    },
+    {
+      "name": "missions.postings.csv",
+      "sha256": "3CAA1CADC109EDCE496A1043194EB8533F2B79AC92F2EB5F0CA6B5D7C8FBB078",
+      "bytes": 17292
+    },
+    {
+      "name": "names.rooms.csv",
+      "sha256": "9ACBE4095547BDE92AE46B72F50996DD4CE20C585216DD1958CEE290787B1171",
+      "bytes": 9422
+    },
+    {
+      "name": "ui.chapters.csv",
+      "sha256": "AC488823ED20B71D04ABA271BBD5DAE050C78927D7A3CF83D021560B77A4ACB6",
+      "bytes": 512
+    },
+    {
+      "name": "ui.context.csv",
+      "sha256": "562A5717FB6520DEBE1AB7720CF88087A5F8FBB61551688ED8300742E1EA965A",
+      "bytes": 1806
+    },
+    {
+      "name": "ui.gamemessage.csv",
+      "sha256": "A4DB9A8156702DFDF3FDA392513D9A3879B7EC76D71C7952244EAED608E5C1F8",
+      "bytes": 6707
+    },
+    {
+      "name": "ui.handbook.csv",
+      "sha256": "7EE5E40EFB8095719081EFF826B939E2ED99131287FA5855785F1F72C417E414",
+      "bytes": 3412
+    },
+    {
+      "name": "ui.interaction.csv",
+      "sha256": "772DFA4F6F9CE0F4553D16183621DC3948B17F1A464175487E9A9DCAD0A72AE3",
+      "bytes": 10253
+    },
+    {
+      "name": "ui.interface.csv",
+      "sha256": "EB2257BDFE2E97A1872CE903F30362B12C919DB0F61973801BEB85B1A0A1135B",
+      "bytes": 66285
+    },
+    {
+      "name": "ui.loading.csv",
+      "sha256": "52A24509017F3ECE9242D2C9FE86DCFE68BD7591768C85D4965C5A7C1E249709",
+      "bytes": 3648
+    },
+    {
+      "name": "ui.popups.csv",
+      "sha256": "E660397866CDF76CD8A5B041E3F93688830AC90A7A9AF3917A9FF6EDAE2F945D",
+      "bytes": 21221
+    },
+    {
+      "name": "ui.states.csv",
+      "sha256": "D8C8146F775885DED62C5B32429AA0363EAAAEA877635CD6BBFBDFA52BD8774C",
+      "bytes": 7577
+    },
+    {
+      "name": "ui.tooltips.csv",
+      "sha256": "787700EAA19700D462D98792AE1D1B22E827F7A76E84E10F6F926EEFD46C5838",
+      "bytes": 10996
+    },
+    {
+      "name": "ui.virtualkeyboard.csv",
+      "sha256": "935A324355E1CB2BA647CE5FFDAB5C4FC27C254ACA5C826037BA704AB40B293C",
+      "bytes": 3318
+    }
+  ]
+}

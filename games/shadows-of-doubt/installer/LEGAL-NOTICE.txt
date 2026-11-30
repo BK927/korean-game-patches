@@ -1,0 +1,4 @@
+This is an unofficial, fan-made Korean localization for Shadows of Doubt by ColePowered Games.
+It adds a new language folder only and contains no original game executable, asset or data file.
+A legally purchased copy of the game is required. Shadows of Doubt and related marks belong to their respective owners.
+Korean text is rendered with the Noto Sans KR font that already ships with the game; no font is bundled.

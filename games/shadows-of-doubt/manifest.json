@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "game": {
+    "slug": "shadows-of-doubt",
+    "title": "Shadows of Doubt",
+    "developer": "ColePowered Games",
+    "platform": "Windows / Steam",
+    "steamAppId": 986130,
+    "engine": "Unity 2021.3.45f2 (IL2CPP)"
+  },
+  "patchVersion": "0.1.0-rc1",
+  "status": "RELEASE_CANDIDATE",
+  "supportedGameBuild": "26483926",
+  "method": "language-folder",
+  "modifiesOriginalFiles": false,
+  "target": {
+    "relativePath": "Shadows of Doubt_Data/StreamingAssets/Strings/Korean",
+    "languageCode": "Korean",
+    "systemLanguage": 23,
+    "font": "built-in NotoSansKR-Regular SDF - DYNAMIC (TMP fallback)"
+  },
+  "supportedSource": {
+    "Strings/English/DDS/dds.blocks.csv": "4BB8413644F6B0FCC052CB775256685C36A65D22724DFA07A6BE73A1405CEF98",
+    "Strings/English/Interface/ui.interface.csv": "9FA123BC687680D1798A815A6882C78CCE0F5B2D6010F9B88C46C5165216F679"
+  },
+  "translation": {
+    "sourceLanguage": "en",
+    "files": 22,
+    "rows": 7881,
+    "uniqueSourceStrings": 7202,
+    "sourceCharacters": 353980,
+    "supervisorCorrections": 141,
+    "pinnedFragments": 75
+  },
+  "release": {
+    "tag": "shadows-of-doubt/v0.1.0-rc1",
+    "asset": "shadows-of-doubt_KoreanPatch_v0.1.0-rc1.zip"
+  },
+  "qa": {
+    "static": "PASS",
+    "installRestore": "PASS",
+    "runtime": "PASS (menus, setup, loading, intro, HUD, notebook, handbook)"
+  },
+  "knownLimitations": [
+    "Citizen, company, street and building names stay in English, as in the official Japanese and Chinese localizations",
+    "Particles after name tokens may appear in paired form such as 은(는)",
+    "Gendered dialogue variants (_F, _NB keys) are not used",
+    "Strings added by later game updates fall back to English"
+  ]
+}

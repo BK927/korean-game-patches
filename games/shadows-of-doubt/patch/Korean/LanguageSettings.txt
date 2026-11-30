@@ -1,0 +1,11 @@
+{
+    "languageCode": "Korean",
+    "displayName": "한국어",
+    "documentColumn": 1,
+    "systemLanguage": 23,
+    "swapCitizenTitleOrder": true,
+    "staticKillerMoniker": true,
+    "startText": "아무 버튼이나 누르세요",
+    "useShortenedDays": false,
+    "shortenedDaysLength": 3
+}
